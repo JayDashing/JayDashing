@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm John Alfred Eborda</h1>
 <h3 align="center">A passionate software developer from Davao City, Philippines</h3>
 
-- 🔭 I’m currently working on [Fake Instagram Detection - Machine Learning System](https://github.com/JayDashing/fake-ig-detector.git)
+- 🔭 I’m currently working on [NutriTrack - Nutrition Tracker System](https://github.com/JayDashing/nutrition_tracker.git)
 
 - 🌱 I’m currently learning **React.js, Node.js**
 
