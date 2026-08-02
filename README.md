@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm John Alfred Eborda</h1>
-<h3 align="center">A passionate software developer from Davao City, Philippines</h3>
+<h3 align="center">An aspiring software developer from Davao City, Philippines</h3>
 
 - 🔭 I’m currently working on [NutriTrack - Nutrition Tracker System](https://github.com/JayDashing/nutrition_tracker.git)
 
